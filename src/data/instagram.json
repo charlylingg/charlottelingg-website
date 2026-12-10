@@ -1,6 +1,15 @@
 {
-  "aktualisiert": "2026-11-22T06:02:19.065Z",
+  "aktualisiert": "2026-12-10T20:50:44.384Z",
   "beitraege": [
+    {
+      "id": "18126555454934149",
+      "permalink": "https://www.instagram.com/p/DgvGfCHDNwa/",
+      "datum": "2026-12-09",
+      "typ": "CAROUSEL_ALBUM",
+      "bild": "18126555454934149.jpg",
+      "breite": 525,
+      "hoehe": 700
+    },
     {
       "id": "18150519538602067",
       "permalink": "https://www.instagram.com/p/DgApDJPkTmt/",
@@ -44,15 +53,6 @@
       "typ": "CAROUSEL_ALBUM",
       "bild": "18101146562624376.jpg",
       "breite": 700,
-      "hoehe": 700
-    },
-    {
-      "id": "18143992645527461",
-      "permalink": "https://www.instagram.com/reel/DbTXxg2KBpT/",
-      "datum": "2026-07-27",
-      "typ": "VIDEO",
-      "bild": "18143992645527461.jpg",
-      "breite": 394,
       "hoehe": 700
     }
   ]
