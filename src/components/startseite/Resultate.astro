@@ -20,11 +20,19 @@ const resultate = await getCollection('resultate', (r) => !r.data.beispiel);
 const nachOrt = (a: (typeof resultate)[number], b: (typeof resultate)[number]) =>
   a.data.ort.localeCompare(b.data.ort, 'de');
 
-/** Podest in der Reihenfolge des Designs: 2. links, 1. Mitte, 3. rechts */
-const podest = [2, 1, 3].map((rang) => ({
-  rang,
-  rennen: resultate.filter((r) => r.data.stufe === 'Europacup' && r.data.rang === rang).sort(nachOrt),
-}));
+/**
+ * Podest in der Reihenfolge des Designs: 2. links, 1. Mitte, 3. rechts.
+ * Gleicher Ort und gleiche Disziplin auf demselben Platz erscheinen als ein Eintrag mit «2×» (z. B. Zinal 2× Riesenslalom).
+ */
+const podest = [2, 1, 3].map((rang) => {
+  const eintraege: { ort: string; disziplin: string; anzahl: number }[] = [];
+  for (const r of resultate.filter((r) => r.data.stufe === 'Europacup' && r.data.rang === rang).sort(nachOrt)) {
+    const gleich = eintraege.find((e) => e.ort === r.data.ort && e.disziplin === r.data.disziplin);
+    if (gleich) gleich.anzahl += 1;
+    else eintraege.push({ ort: r.data.ort, disziplin: r.data.disziplin, anzahl: 1 });
+  }
+  return { rang, rennen: eintraege };
+});
 
 const stufenReihenfolge = ['Weltcup', 'WM'];
 /** Neueste Saison in den Daten: Kacheln aus dieser Saison zeigen das Jahr und verlinken auf die FIS-Rangliste */
@@ -119,8 +127,13 @@ const medaille: Record<number, string> = { 1: 'gold', 2: 'silber', 3: 'bronze' }
                 <ul role="list" class="podium__rennen">
                   {stufe.rennen.map((r) => (
                     <li>
-                      <strong class="podium__ort">{r.data.ort}</strong>{' '}
-                      {disziplinName(r.data.disziplin) && <span class="podium__disziplin">{disziplinName(r.data.disziplin)}</span>}
+                      <strong class="podium__ort">{r.ort}</strong>{' '}
+                      {disziplinName(r.disziplin) && (
+                        <span class="podium__disziplin">
+                          {r.anzahl > 1 && `${r.anzahl}× `}
+                          {disziplinName(r.disziplin)}
+                        </span>
+                      )}
                     </li>
                   ))}
                 </ul>

@@ -6,5 +6,9 @@ stufe: Europacup
 disziplinen: [Riesenslalom, Riesenslalom]
 ort: "Zinal"
 land: SUI
-status: geplant
+status: gefahren
 fis_link: https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62980
+resultat_de: "2× Rang 1"
+resultat_fr: "2× 1re place"
+# Link auf die Rangliste des ersten Rennens (30.11.2026); zweites Rennen: raceid=131805
+resultat_link: https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131804

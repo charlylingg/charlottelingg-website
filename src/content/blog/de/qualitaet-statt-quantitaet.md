@@ -5,5 +5,5 @@ kategorie: "Training"
 teaser: "Jeder Tag zählt. Wie ich mein Training heute aufbaue und warum weniger manchmal mehr ist."
 status: folgt
 freigabe: true
-reihenfolge: 3
+reihenfolge: 4
 ---

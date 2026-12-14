@@ -6,7 +6,7 @@ ort: "Sölden"
 teaser: "Meine Comeback-Saison beginnt. Was ich mir für diesen Winter vornehme und worauf ich mich am meisten freue."
 status: veroeffentlicht
 freigabe: true
-reihenfolge: 1
+reihenfolge: 2
 bild: true
 ---
 

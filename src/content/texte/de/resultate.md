@@ -4,7 +4,7 @@ sektion: resultate
 freigabe: true
 kicker: "02 Resultate"
 titel: "Was ich erreicht habe"
-lead: "Fünf Podestplätze im Europacup, davon zwei Siege."
+lead: "Acht Podestplätze im Europacup, davon vier Siege."
 fis_profil:
   text: "Profil auf fis-ski.com"
   url: "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=203810"
