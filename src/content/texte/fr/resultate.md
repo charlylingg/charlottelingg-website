@@ -5,7 +5,7 @@ freigabe: true
 uebersetzt: true
 kicker: "02 Résultats"
 titel: "Ce que j’ai accompli"
-lead: "Cinq podiums en Coupe d’Europe, dont deux victoires."
+lead: "Huit podiums en Coupe d’Europe, dont quatre victoires."
 fis_profil:
   text: "Profil sur fis-ski.com"
   url: "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=203810"

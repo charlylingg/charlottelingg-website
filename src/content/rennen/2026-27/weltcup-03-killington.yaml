@@ -7,4 +7,6 @@ disziplinen: [Riesenslalom, Slalom]
 ort: "Killington"
 land: USA
 status: geplant
+# Charlotte ist nicht gestartet (Auftrag Michel Gurnari, 14.12.2026)
+ohne_start: true
 fis_link: https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62774

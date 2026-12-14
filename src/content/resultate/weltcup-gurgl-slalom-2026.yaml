@@ -1,0 +1,12 @@
+# Geprüft gegen FIS-Rangliste, abgerufen 14.12.2026.
+geprueft: true
+datum: 2026-11-21
+saison: 2026/27
+stufe: Weltcup
+disziplin: Slalom
+ort: "Gurgl"
+land: AUT
+rang: 22
+fis_link: https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131581
+# Bleibt in den Daten, erscheint aber nicht als Kachel (Kachel zeigt das beste Weltcupresultat, Levi 2026)
+kachel: false

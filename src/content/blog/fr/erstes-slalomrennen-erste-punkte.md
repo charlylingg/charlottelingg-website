@@ -8,7 +8,7 @@ teaser: "Avec le dossard 56 jusqu’aux premiers points en Coupe du monde depuis
 status: veroeffentlicht
 freigabe: true
 uebersetzt: true
-reihenfolge: 0
+reihenfolge: 1
 bild: true
 ---
 

@@ -6,7 +6,7 @@ kategorie: "Persönlich"
 teaser: "Was mich die langen Wege zurück gelehrt haben und warum mich diese Zeit stärker gemacht hat."
 status: veroeffentlicht
 freigabe: false
-reihenfolge: 2
+reihenfolge: 3
 bild: true
 ---
 

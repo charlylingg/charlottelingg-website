@@ -7,8 +7,8 @@ ort: "Levi"
 teaser: "Mit Startnummer 56 zu den ersten Weltcuppunkten nach meinem Comeback: So habe ich den Slalom in Levi erlebt."
 status: veroeffentlicht
 freigabe: true
-# Neueste zuerst: steht vor «Zurück im Weltcup» (reihenfolge: 1)
-reihenfolge: 0
+# Neueste zuerst: steht nach «Mehr als nur Resultate» (reihenfolge: 0) und vor «Zurück im Weltcup» (reihenfolge: 2)
+reihenfolge: 1
 bild: true
 ---
 
