@@ -1,15 +1,13 @@
 # Blogbeitrag «Mehr als nur Resultate» (Querformat 16:10): Vorschaukarte und Beitragsseite, DE und FR.
 # Europacup-Riesenslalom Zinal, 30.11.–01.12.2026, Zielraum. Geliefert von Michel Gurnari am 14.12.2026.
-# OFFEN: Fotograf und Lizenz sind in der Nachricht vom 14.12.2026 nicht angegeben.
-# Sobald Michel beides bestätigt: Namen bei «fotograf» eintragen, in LIZENZEN.md vermerken und lizenz_geklaert: true setzen.
-# Bis dahin erscheint das Bild nur in der Vorschau mit Entwürfen (PUBLIC_SHOW_ENTWUERFE=true), sonst der Platzhalter.
+# Bildnachweis «Foto: Liechtensteinischer Skiverband». Lizenz geklärt, bestätigt durch Michel Gurnari am 14.12.2026 (siehe LIZENZEN.md).
 datei: /bilder/blog-mehr-als-nur-resultate.webp
 fallback: /bilder/blog-mehr-als-nur-resultate.jpg
 breite: 1600
 hoehe: 1000
 alt_de: "Charlotte Lingg jubelt mit drei Betreuern im Zielraum in Zinal"
 alt_fr: "Charlotte Lingg fête avec trois membres de son encadrement dans l’aire d’arrivée de Zinal"
-fotograf: "[FOTOGRAF]"
-lizenz_geklaert: false
+fotograf: "Liechtensteinischer Skiverband"
+lizenz_geklaert: true
 # Bild bereits auf 16:10 zugeschnitten: Charlotte und die drei Betreuer ganz im Bild, Köpfe und erhobene Arme nicht angeschnitten
 ausschnitt: "50% 50%"
