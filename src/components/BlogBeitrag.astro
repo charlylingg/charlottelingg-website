@@ -89,23 +89,58 @@ const zeile = [beitrag.data.kategorie, [beitrag.data.ort, datum].filter(Boolean)
     line-height: var(--line-160);
   }
 
-  .beitrag__text :global(ul) {
+  .beitrag__text :global(ul),
+  .beitrag__text :global(ol) {
     display: flex;
     flex-direction: column;
     gap: var(--space-8);
-    padding: 0;
+    padding: 0 0 0 var(--space-20);
+  }
+
+  .beitrag__text :global(ul) {
     list-style: none;
   }
 
-  .beitrag__text :global(li) {
+  /*
+   * Einträge, die mit <strong> beginnen (z. B. «- **2019** …»), werden zweispaltig gesetzt.
+   * Alle übrigen sind normale Aufzählungen über die volle Textbreite.
+   */
+  .beitrag__text :global(li:has(> strong:first-child)) {
     display: grid;
     grid-template-columns: var(--space-48) minmax(0, 1fr);
     gap: var(--space-10);
+    margin-left: calc(-1 * var(--space-20));
   }
 
-  .beitrag__text :global(li strong) {
+  .beitrag__text :global(li > strong:first-child) {
     font-family: var(--font-display);
     font-size: var(--size-20);
+    color: var(--color-beere);
+  }
+
+  .beitrag__text :global(li:has(> strong:first-child))::marker {
+    content: none;
+  }
+
+  /* Normale Aufzählung: kleiner Punkt in beere */
+  .beitrag__text :global(ul > li:not(:has(> strong:first-child))) {
+    position: relative;
+  }
+
+  .beitrag__text :global(ul > li:not(:has(> strong:first-child)))::before {
+    content: '';
+    position: absolute;
+    top: calc(var(--line-160) * 0.5em - var(--space-6) / 2);
+    left: calc(-1 * var(--space-20));
+    width: var(--space-6);
+    height: var(--space-6);
+    background: var(--color-beere);
+  }
+
+  /* Nummerierte Liste: Zahlen in beere */
+  .beitrag__text :global(ol > li)::marker {
+    font-family: var(--font-display);
+    font-weight: var(--weight-600);
     color: var(--color-beere);
   }
 </style>
